@@ -1,0 +1,9 @@
+# MATLAB gecici dosyalari
+*.asv
+*.m~
+*.autosave
+*.slxc
+slprj/
+codegen/
+*.mex*
+__pycache__/
